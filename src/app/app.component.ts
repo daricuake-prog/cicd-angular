@@ -10,4 +10,4 @@ import { RouterOutlet } from '@angular/router';
 export class AppComponent {
   title = 'Práctica 4: CI/CD con GitHub Actions (versión 2)';
 }
-}
+
