@@ -8,5 +8,5 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.component.css'
 })
 export class AppComponent {
-  title = 'Práctica 4: CI/CD con GitHub Actions';
+  titulo = 'Práctica 4: CI/CD con GitHub Actions';
 }
